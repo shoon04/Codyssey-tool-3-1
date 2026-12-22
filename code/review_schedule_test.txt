@@ -1,0 +1,9 @@
+A PASS {"nextReviewDate":"2026-12-23","reviewInterval":1,"priority":"높음"}
+B PASS {"nextReviewDate":"2026-12-26","reviewInterval":4,"priority":"보통"}
+C PASS {"nextReviewDate":"2026-12-29","reviewInterval":7,"priority":"낮음"}
+D PASS {"nextReviewDate":"2027-01-04","reviewInterval":13,"priority":"낮음"}
+E PASS 이해도는 1~5 사이의 정수여야 합니다.
+F PASS 유효하지 않은 날짜입니다.
+G PASS 횟수는 0 이상의 정수여야 합니다.
+H PASS {"nextReviewDate":"2027-01-08","reviewInterval":17,"priority":"낮음"}
+8/8 PASS
